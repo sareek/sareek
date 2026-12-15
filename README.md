@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Sarik Dhungel: Data Center Ops tech at Equinix, Networking, IT Support, Wireless and 5G O-RAN background" />
+<img src="./assets/banner.svg" width="100%" alt="Sarik Dhungel: Data Center Ops Tech at Equinix, Networking, Linux and Python, Wireless and 5G O-RAN" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=640&lines=Now%3A+Data+Center+Operations+%40+Equinix;Network+%26+Layer+1-3+troubleshooting;IT+support+%C2%B7+Linux+%C2%B7+Python;5G+O-RAN+testbed+research+%28GMU%29;M.S.+Applied+IT+%C2%B7+George+Mason+University" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=640&lines=Data+Center+Ops+Tech+%40+Equinix;Network+%26+Layer+1-3+troubleshooting;Linux+%C2%B7+Python+%C2%B7+Bash;5G+O-RAN+testbed+research+%28GMU%29;M.S.+Applied+IT+%C2%B7+George+Mason+University" alt="Typing intro" />
 
 <p>
   <a href="https://www.linkedin.com/in/sarik-dhungel-108380133/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -24,7 +24,7 @@ I like building, testing and fixing systems end to end, and helping the people w
 
 ## 🧭 Highlights
 
-- 🌐 **Now:** Data Center Operations Tech IV at **Equinix**: network, hardware and customer support, cross-connects, console access for remote engineers, tickets
+- 🌐 **Now:** Data Center Operations Tech IV at **Equinix**: Layer 1-3 network troubleshooting, server and hardware break-fix, cross-connects, console access for remote engineers
 - 🔧 **Now:** CCNA prep and a set of network engineering labs (in progress)
 - 📡 Graduate Research Assistant, **NextG Wireless Labs** (GMU and NC State): 5G O-RAN testbeds
 - 📝 **ACM MobiCom 2024** paper and **NSF AERPAW** honor from that research
@@ -45,15 +45,10 @@ I like building, testing and fixing systems end to end, and helping the people w
   <img src="https://img.shields.io/badge/Rack%20%26%20Stack-00B8D9?style=for-the-badge" alt="Rack & Stack" />
 </p>
 
-**🧰 Support & operations**
+**💻 Core tools**
 
 <p>
-  <img src="https://img.shields.io/badge/Console%20Access%20for%20Remote%20Engineers-7B5CFF?style=for-the-badge" alt="Console Access for Remote Engineers" />
-  <img src="https://img.shields.io/badge/Remote%20%26%20Smart%20Hands-7B5CFF?style=for-the-badge" alt="Remote & Smart Hands" />
-  <img src="https://img.shields.io/badge/Ticket--Based%20Support-7B5CFF?style=for-the-badge" alt="Ticket-Based Support" />
-  <img src="https://img.shields.io/badge/Hardware%20Break--Fix-7B5CFF?style=for-the-badge" alt="Hardware Break-Fix" />
-  <img src="https://img.shields.io/badge/Server%20Troubleshooting-7B5CFF?style=for-the-badge" alt="Server Troubleshooting" />
-  <img src="https://img.shields.io/badge/Customer--Facing%20Troubleshooting-7B5CFF?style=for-the-badge" alt="Customer-Facing Troubleshooting" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,python,git,matlab" alt="Linux, Bash, Python, Git, MATLAB" />
 </p>
 
 **📡 Wireless & 5G (research)**
@@ -67,10 +62,15 @@ I like building, testing and fixing systems end to end, and helping the people w
   <img src="https://img.shields.io/badge/RF%20Link%20Budgets-E83E8C?style=for-the-badge" alt="RF Link Budgets" />
 </p>
 
-**💻 Core tools**
+**🧰 Hands-on troubleshooting & support**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,python,git,matlab" alt="Linux, Bash, Python, Git, MATLAB" />
+  <img src="https://img.shields.io/badge/Hardware%20Break--Fix-7B5CFF?style=for-the-badge" alt="Hardware Break-Fix" />
+  <img src="https://img.shields.io/badge/Server%20Troubleshooting-7B5CFF?style=for-the-badge" alt="Server Troubleshooting" />
+  <img src="https://img.shields.io/badge/Console%20Access%20for%20Remote%20Engineers-7B5CFF?style=for-the-badge" alt="Console Access for Remote Engineers" />
+  <img src="https://img.shields.io/badge/Remote%20%26%20Smart%20Hands-7B5CFF?style=for-the-badge" alt="Remote & Smart Hands" />
+  <img src="https://img.shields.io/badge/Customer--Facing%20Troubleshooting-7B5CFF?style=for-the-badge" alt="Customer-Facing Troubleshooting" />
+  <img src="https://img.shields.io/badge/Ticket--Based%20Support-7B5CFF?style=for-the-badge" alt="Ticket-Based Support" />
 </p>
 
 **📚 Learning now**
