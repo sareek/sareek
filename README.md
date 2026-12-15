@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Sarik Dhungel: Data Center Ops at Equinix, Networking, IT Support, Wireless and 5G O-RAN background" />
+<img src="./assets/banner.svg" width="100%" alt="Sarik Dhungel: Data Center Ops tech at Equinix, Networking, IT Support, Wireless and 5G O-RAN background" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=640&lines=Now%3A+Data+Center+Operations+%40+Equinix;Network+%26+Layer+1-3+troubleshooting;IT+support+%C2%B7+Linux+%C2%B7+Python;5G+O-RAN+testbed+research+%28GMU%29;M.S.+Applied+IT+%C2%B7+George+Mason+University" alt="Typing intro" />
 
